@@ -1,4 +1,4 @@
-name: Build & Release TCT Orbit Binaries
+name: Build & Release Kunlong Binaries
 
 on:
   push:
@@ -203,9 +203,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.get_tag.outputs.TAG }}
-          name: "TCT Orbit ${{ steps.get_tag.outputs.TAG }}"
+          name: "Kunlong ${{ steps.get_tag.outputs.TAG }}"
           body: |
-            ## TCT Orbit ${{ steps.get_tag.outputs.TAG }} Official Release
+            ## Kunlong ${{ steps.get_tag.outputs.TAG }} Official Release
             
             Focused, fast, and distraction-free desktop web browsing. Built on Chromium with zero telemetry and sovereign local data.
             

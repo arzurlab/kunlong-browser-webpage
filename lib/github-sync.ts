@@ -61,6 +61,29 @@ export function inferAssetMetadata(filename: string): {
 }
 
 /**
+ * Versions >= 0.1.16 use the Kunlong brand name; earlier releases remain TCT Orbit.
+ */
+export function isKunlongVersion(version: string): boolean {
+  const match = version.trim().match(/^v?(\d+)\.(\d+)\.(\d+)/i);
+  if (!match) return true;
+  const major = Number(match[1]);
+  const minor = Number(match[2]);
+  const patch = Number(match[3]);
+  if (major !== 0) return major > 0;
+  if (minor !== 1) return minor > 1;
+  return patch >= 16;
+}
+
+export function formatReleaseTitle(rawName: string | null | undefined, version: string): string {
+  const useKunlong = isKunlongVersion(version);
+  const brand = useKunlong ? "Kunlong" : "TCT Orbit";
+  if (!rawName || rawName.trim() === "" || rawName.trim() === version) {
+    return `${brand} ${version}`;
+  }
+  return useKunlong ? rawName.replace(/\b(?:TCT\s+)?Orbit\b/gi, "Kunlong") : rawName;
+}
+
+/**
  * Fetch and synchronize a GitHub release into the database
  */
 export async function syncReleaseFromGitHub(
@@ -101,10 +124,13 @@ export async function syncReleaseFromGitHub(
     const ghRelease = await response.json();
     const version = ghRelease.tag_name || tag || "v0.1.2";
     // GitHub names an untitled release after its tag; show the product name instead.
-    const title = ghRelease.name && ghRelease.name !== version ? ghRelease.name : `Kunlong ${version}`;
-    const notes =
+    // From v0.1.16 onward, normalize synced releases to the Kunlong brand name.
+    const useKunlong = isKunlongVersion(version);
+    const title = formatReleaseTitle(ghRelease.name, version);
+    const rawNotes =
       ghRelease.body ||
       `Official ${version} build produced and distributed via GitHub Actions CI/CD for Windows, macOS, and Linux.`;
+    const notes = useKunlong ? rawNotes.replace(/\bTCT\s+Orbit\b/gi, "Kunlong") : rawNotes;
     const publishedAt = ghRelease.published_at ? new Date(ghRelease.published_at) : new Date();
 
     // Look for sha256sums.txt if attached
