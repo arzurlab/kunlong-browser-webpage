@@ -5,7 +5,7 @@ import { SupportClient } from "@/components/sections/SupportClient";
 export const metadata: Metadata = {
   title: "Support & Knowledge Base — Help, FAQs & Contact",
   description:
-    "Search the TCT Orbit knowledge base, read FAQs, report bugs, or get in touch directly with The Capy Team (TCT) core engineering group.",
+    "Search the Kunlong knowledge base, read FAQs, report bugs, or get in touch directly with The Capy Team (TCT) core engineering group.",
 };
 
 export default async function SupportPage() {

@@ -3,7 +3,7 @@ import { SUPPORT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "What TCT Orbit stores on your device, which services it connects to, and what this website collects.",
+  description: "What Kunlong stores on your device, which services it connects to, and what this website collects.",
 };
 
 function SupportEmail() {
@@ -21,14 +21,14 @@ export default function PrivacyPolicyPage() {
         <p className="text-sm font-medium text-primary">Legal</p>
         <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight text-foreground">Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: November 25, 2026</p>
-        <p className="text-base leading-relaxed text-muted-foreground">TCT Orbit keeps your browsing data on your device and includes no analytics. This policy covers the browser and this website.</p>
+        <p className="text-base leading-relaxed text-muted-foreground">Kunlong keeps your browsing data on your device and includes no analytics. This policy covers the browser and this website.</p>
       </div>
 
       <div className="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-none space-y-10 text-sm leading-relaxed text-muted-foreground">
           <section className="space-y-3">
             <h2 className="text-xl font-semibold text-foreground">1. Who we are</h2>
-            <p>TCT Orbit is made by The Capy Team (TCT), called &ldquo;we&rdquo; here. We do not have a company email address yet, so messages go to a team member&rsquo;s personal email: <SupportEmail />.</p>
+            <p>Kunlong is made by The Capy Team (TCT), called &ldquo;we&rdquo; here. We do not have a company email address yet, so messages go to a team member&rsquo;s personal email: <SupportEmail />.</p>
           </section>
 
           <section className="space-y-3">
@@ -84,12 +84,12 @@ export default function PrivacyPolicyPage() {
 
           <section className="space-y-3">
             <h2 className="text-xl font-semibold text-foreground">8. Children</h2>
-            <p>TCT Orbit is a general-purpose browser and is not directed at children. We do not knowingly collect children&rsquo;s personal information.</p>
+            <p>Kunlong is a general-purpose browser and is not directed at children. We do not knowingly collect children&rsquo;s personal information.</p>
           </section>
 
           <section className="space-y-3">
             <h2 className="text-xl font-semibold text-foreground">9. Security</h2>
-            <p>We take reasonable steps to protect information, but no software or website is completely secure. Our installers are not yet code-signed by a Microsoft-trusted certificate or notarized by Apple. Download only from this site or our GitHub Releases, and keep TCT Orbit up to date.</p>
+            <p>We take reasonable steps to protect information, but no software or website is completely secure. Our installers are not yet code-signed by a Microsoft-trusted certificate or notarized by Apple. Download only from this site or our GitHub Releases, and keep Kunlong up to date.</p>
           </section>
 
           <section className="space-y-3">

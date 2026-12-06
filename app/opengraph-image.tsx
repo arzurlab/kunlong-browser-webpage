@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import fs from "node:fs";
 import path from "node:path";
 
-export const alt = "TCT Orbit — Browse in Orbit. Focused, Fast, Private.";
+export const alt = "Kunlong — Focused, Fast, Private.";
 export const size = {
   width: 1200,
   height: 630,
@@ -44,7 +44,7 @@ export default async function Image() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={logoBase64}
-            alt="TCT Orbit"
+            alt="Kunlong"
             width={104}
             height={104}
             style={{
@@ -67,7 +67,7 @@ export default async function Image() {
             marginBottom: "16px",
           }}
         >
-          TCT Orbit
+          Kunlong
         </div>
 
         {/* Subtitle */}
@@ -81,7 +81,7 @@ export default async function Image() {
             marginBottom: "36px",
           }}
         >
-          Browse in orbit. Focused, fast, private.
+          Focused, fast, private.
         </div>
 
         {/* Badges */}

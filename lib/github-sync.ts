@@ -101,7 +101,7 @@ export async function syncReleaseFromGitHub(
     const ghRelease = await response.json();
     const version = ghRelease.tag_name || tag || "v0.1.2";
     // GitHub names an untitled release after its tag; show the product name instead.
-    const title = ghRelease.name && ghRelease.name !== version ? ghRelease.name : `TCT Orbit ${version}`;
+    const title = ghRelease.name && ghRelease.name !== version ? ghRelease.name : `Kunlong ${version}`;
     const notes =
       ghRelease.body ||
       `Official ${version} build produced and distributed via GitHub Actions CI/CD for Windows, macOS, and Linux.`;

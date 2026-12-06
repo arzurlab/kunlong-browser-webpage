@@ -100,7 +100,7 @@ export function FaqCrudClient({ initialFaqs }: FaqCrudClientProps) {
 
               <div>
                 <label className="text-xs font-medium text-foreground mb-1 block">Question</label>
-                <Input name="question" required placeholder="What makes TCT Orbit different?" className="rounded-xl h-10 text-xs" />
+                <Input name="question" required placeholder="What makes Kunlong different?" className="rounded-xl h-10 text-xs" />
               </div>
 
               <div>

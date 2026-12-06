@@ -62,7 +62,7 @@ export async function subscribeNewsletterAction(formData: FormData): Promise<Act
     if (existing) {
       return {
         success: true,
-        message: "You're already on the list! Thank you for supporting TCT Orbit.",
+        message: "You're already on the list! Thank you for supporting Kunlong.",
       };
     }
 
@@ -76,7 +76,7 @@ export async function subscribeNewsletterAction(formData: FormData): Promise<Act
     safeRevalidatePath("/");
     return {
       success: true,
-      message: "Welcome aboard! You're subscribed to Orbit updates.",
+      message: "Welcome aboard! You're subscribed to Kunlong updates.",
     };
   } catch (error) {
     console.error("Newsletter subscription error:", error);

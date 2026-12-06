@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
   title: "Release Notes",
-  description: "What's new in each TCT Orbit release: new features, fixes and improvements.",
+  description: "What's new in each Kunlong release: new features, fixes and improvements.",
   alternates: { canonical: "/changelog" },
 };
 
@@ -21,7 +21,7 @@ export default async function ChangelogPage() {
     <div className="pb-24 pt-14 sm:pt-20">
       <header className="mx-auto max-w-3xl px-5 text-center sm:px-8">
         <p className="text-sm font-medium text-primary">Release notes</p>
-        <h1 className="mt-3 text-4xl font-semibold tracking-[-0.035em] sm:text-6xl">What&apos;s new in Orbit</h1>
+        <h1 className="mt-3 text-4xl font-semibold tracking-[-0.035em] sm:text-6xl">What&apos;s new in Kunlong</h1>
         <p className="mx-auto mt-5 max-w-xl text-lg text-muted-foreground">
           New features, fixes and improvements in every release.
         </p>
@@ -115,7 +115,7 @@ function EmptyState() {
         We&apos;re writing up what&apos;s in each version. Meanwhile, the latest build is ready to download.
       </p>
       <Button asChild className="mt-7 rounded-full px-6">
-        <Link href="/download">Download TCT Orbit</Link>
+        <Link href="/download">Download Kunlong</Link>
       </Button>
     </div>
   );

@@ -30,7 +30,7 @@ import {
 export const metadata: Metadata = {
   title: "Features — Spaces, Split View, Command Bar & More",
   description:
-    "Everything built into TCT Orbit: vertical tabs and Spaces, Split View, Command Bar, Zen and Reader modes, Space notes, Pomodoro timer, tab search, and keyboard shortcuts.",
+    "Everything built into Kunlong: vertical tabs and Spaces, Split View, Command Bar, Zen and Reader modes, Space notes, Pomodoro timer, tab search, and keyboard shortcuts.",
   alternates: { canonical: "/features" },
 };
 
@@ -146,7 +146,7 @@ const TOOLS: Array<{ id: string; icon: LucideIcon; title: string; copy: string; 
       "Chrome, Edge, Brave, Vivaldi, Opera, Firefox",
       "Bookmarks HTML files",
       "Encrypted backup in OneDrive, Dropbox or iCloud",
-      "No Orbit server · passwords not imported",
+      "No Kunlong server · passwords not imported",
     ],
   },
   {
@@ -301,7 +301,7 @@ export default function FeaturesPage() {
           <Button asChild size="lg" className="rounded-full px-6 font-semibold">
             <Link href="/download" className="flex items-center gap-2">
               <Download className="size-4" />
-              Download TCT Orbit
+              Download Kunlong
             </Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="rounded-full px-6">
@@ -420,7 +420,7 @@ export default function FeaturesPage() {
               Keyboard first.
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Press <kbd>Ctrl/Cmd+/</kbd> or <kbd>?</kbd> in Orbit to see this list anytime. On macOS, use Cmd instead of Ctrl.
+              Press <kbd>Ctrl/Cmd+/</kbd> or <kbd>?</kbd> in Kunlong to see this list anytime. On macOS, use Cmd instead of Ctrl.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -453,7 +453,7 @@ export default function FeaturesPage() {
           <Button asChild size="lg" className="rounded-full px-7 font-semibold">
             <Link href="/download" className="flex items-center gap-2">
               <Download className="size-4" />
-              Download TCT Orbit
+              Download Kunlong
             </Link>
           </Button>
         </div>

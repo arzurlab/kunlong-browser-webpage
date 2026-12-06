@@ -12,10 +12,10 @@ export function OrbitLogo({ className = "", size = 28, showText = true }: OrbitL
     <Link
       href="/"
       className={`inline-flex items-center gap-2 transition-opacity hover:opacity-80 ${className}`}
-      aria-label="TCT Orbit home"
+      aria-label="Kunlong home"
     >
       <Image src="/logo.png" alt="" width={size} height={size} priority className="shrink-0 object-contain" />
-      {showText && <span className="font-semibold text-[17px] tracking-tight text-foreground">TCT Orbit</span>}
+      {showText && <span className="font-semibold text-[17px] tracking-tight text-foreground">Kunlong</span>}
     </Link>
   );
 }

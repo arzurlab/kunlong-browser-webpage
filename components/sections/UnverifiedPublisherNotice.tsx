@@ -17,13 +17,13 @@ export function UnverifiedPublisherNotice() {
               Windows and macOS may warn you when you install
             </h2>
             <p className="text-sm leading-relaxed text-foreground/80">
-              TCT Orbit doesn&apos;t have a Microsoft-trusted code-signing certificate or Apple notarization yet, so
+              Kunlong doesn&apos;t have a Microsoft-trusted code-signing certificate or Apple notarization yet, so
               your system can&apos;t verify the publisher and may call the app untrusted. Only install it if you
               downloaded it from this site or our GitHub Releases, and check its SHA-256 checksum when one is listed.
             </p>
           </div>
           <p className="text-sm font-medium leading-relaxed text-amber-800 dark:text-amber-300">
-            By downloading, you choose to install TCT Orbit at your own responsibility. See our{" "}
+            By downloading, you choose to install Kunlong at your own responsibility. See our{" "}
             <Link href="/terms" className="underline underline-offset-4">
               Terms
             </Link>

@@ -3,7 +3,7 @@ import { prisma } from "../lib/db";
 import { STABLE_RELEASE, POSTS, FAQS } from "./content";
 
 async function main() {
-  console.log("Seeding TCT Orbit database...");
+  console.log("Seeding Kunlong database...");
 
   // Clean existing data for clean idempotent seed
   await prisma.downloadEvent.deleteMany();

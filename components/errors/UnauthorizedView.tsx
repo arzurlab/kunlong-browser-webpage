@@ -90,7 +90,7 @@ export function UnauthorizedView() {
           </Link>
           <span>•</span>
           <Link href="/download" className="hover:text-foreground transition-colors">
-            Download Orbit
+            Download Kunlong
           </Link>
           <span>•</span>
           <Link href="/changelog" className="hover:text-foreground transition-colors">

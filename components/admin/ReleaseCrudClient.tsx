@@ -224,7 +224,7 @@ export function ReleaseCrudClient({ initialReleases }: ReleaseCrudClientProps) {
           </DialogTrigger>
           <DialogContent className="max-w-md bg-card/95 backdrop-blur-xl">
             <DialogHeader>
-              <DialogTitle className="font-heading">Create New Orbit Release</DialogTitle>
+              <DialogTitle className="font-heading">Create New Kunlong Release</DialogTitle>
             </DialogHeader>
             <form onSubmit={handleCreateRelease} className="space-y-3.5 pt-2">
               <div className="grid grid-cols-2 gap-3">
@@ -250,7 +250,7 @@ export function ReleaseCrudClient({ initialReleases }: ReleaseCrudClientProps) {
 
               <div>
                 <label className="text-xs font-medium text-foreground mb-1 block">Title</label>
-                <Input name="title" required placeholder="TCT Orbit v0.1.3 - Security Update" className="rounded-xl h-10 text-xs" />
+                <Input name="title" required placeholder="Kunlong v0.1.3 - Security Update" className="rounded-xl h-10 text-xs" />
               </div>
 
               <div>

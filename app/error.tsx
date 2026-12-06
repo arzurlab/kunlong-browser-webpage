@@ -21,7 +21,7 @@ export default function ErrorBoundary({
         <AlertCircle className="size-8" />
       </div>
       <h2 className="text-2xl sm:text-3xl font-heading font-bold">
-        Orbital System Disruption
+        Something Went Wrong
       </h2>
       <p className="text-muted-foreground text-sm max-w-md">
         An unexpected error occurred while rendering this view. Your local session remains safe and uncompromised.
@@ -31,7 +31,7 @@ export default function ErrorBoundary({
         className="rounded-full bg-primary text-primary-foreground font-medium px-6"
       >
         <RotateCcw className="size-4 mr-2" />
-        <span>Re-align Orbit (Retry)</span>
+        <span>Retry</span>
       </Button>
     </div>
   );

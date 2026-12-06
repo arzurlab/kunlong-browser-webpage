@@ -104,7 +104,7 @@ export function PostCrudClient({ initialPosts }: PostCrudClientProps) {
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="text-xs font-medium text-foreground mb-1 block">Author</label>
-                  <Input name="author" required defaultValue="TCT Orbit Engineering" className="rounded-xl h-10 text-xs" />
+                  <Input name="author" required defaultValue="Kunlong Engineering" className="rounded-xl h-10 text-xs" />
                 </div>
                 <div>
                   <label className="text-xs font-medium text-foreground mb-1 block">Tags (comma-separated)</label>

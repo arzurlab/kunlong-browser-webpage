@@ -8,7 +8,7 @@ export default function Loading() {
         <div className="absolute -inset-3 rounded-full border-2 border-primary/20 border-t-primary animate-spin" />
       </div>
       <div className="text-xs font-mono text-muted-foreground animate-pulse">
-        Aligning orbital data stream...
+        Loading Kunlong...
       </div>
     </div>
   );

@@ -57,7 +57,7 @@ function LoginForm() {
             <OrbitLogo size={36} />
           </div>
           <CardTitle className="text-2xl font-heading font-bold text-foreground">
-            Orbit Console Authentication
+            Kunlong Console Authentication
           </CardTitle>
           <CardDescription className="text-xs text-muted-foreground">
             Enter the master administrator key to manage releases, content, and subscriber registries.

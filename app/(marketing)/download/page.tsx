@@ -5,9 +5,9 @@ import { UnverifiedPublisherNotice } from "@/components/sections/UnverifiedPubli
 import { ShieldCheck, HardDrive, Cpu } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Download TCT Orbit — Windows, macOS and Linux",
+  title: "Download Kunlong — Windows, macOS and Linux",
   description:
-    "Download TCT Orbit for Windows 10/11 (x64), macOS 10.15+ (Apple Silicon) and Linux (x64). Built on Chromium 156 with zero telemetry and local-only data.",
+    "Download Kunlong for Windows 10/11 (x64), macOS 10.15+ (Apple Silicon) and Linux (x64). Built on Chromium 156 with zero telemetry and local-only data.",
 };
 
 export default async function DownloadPage() {
@@ -19,7 +19,7 @@ export default async function DownloadPage() {
       <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-4">
         <p className="text-sm font-medium text-primary">Official stable release</p>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-foreground">
-          Download TCT Orbit <br />
+          Download Kunlong <br />
           <span className="text-muted-foreground">
             {latestRelease?.version || "Latest version"}
           </span>

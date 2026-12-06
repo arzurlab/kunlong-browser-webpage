@@ -132,7 +132,7 @@ const SPACES = [
     tabs: [
       { t: "Q4 Roadmap — Docs", i: FileText, c: "#3b82f6" },
       { t: "Inbox (3)", i: Mail, c: "#f59e0b" },
-      { t: "PR #412 · orbit/app", i: Code2, c: "#525252" },
+      { t: "PR #412 · kunlong/app", i: Code2, c: "#525252" },
       { t: "Sprint board", i: Layers, c: "#8b5cf6" },
     ],
     page: { kicker: "Docs", title: "Q4 Product Roadmap", tone: "light" as const },
@@ -387,8 +387,8 @@ export function SplitViewVisual() {
   };
 
   const code: PaneData = {
-    title: "orbit/app — tabs.ts",
-    url: "code.example/orbit/app",
+    title: "kunlong/app — tabs.ts",
+    url: "code.example/kunlong/app",
     icon: Code2,
     color: "#525252",
     zoom: "90%",

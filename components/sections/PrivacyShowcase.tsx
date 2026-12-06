@@ -39,7 +39,7 @@ export function PrivacyShowcase() {
                 <span className="text-muted-foreground">Nothing to set up.</span>
               </h2>
               <p className="mt-5 max-w-md text-lg leading-relaxed text-muted-foreground">
-                Orbit blocks the tracking web out of the box, sends zero telemetry, and keeps your history, bookmarks and
+                Kunlong blocks the tracking web out of the box, sends zero telemetry, and keeps your history, bookmarks and
                 settings in local files on your device.
               </p>
 
@@ -58,7 +58,7 @@ export function PrivacyShowcase() {
                 href="/privacy-features"
                 className="group mt-10 inline-flex items-center gap-2 rounded-full bg-foreground/5 px-5 py-2.5 text-sm font-medium ring-1 ring-inset ring-foreground/10 transition-colors hover:bg-foreground/10"
               >
-                How Orbit protects you
+                How Kunlong protects you
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>

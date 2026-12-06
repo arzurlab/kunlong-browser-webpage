@@ -46,7 +46,7 @@ export function OsAwareDownloadButton({
         }`}
       >
         <Download className="size-4" aria-hidden />
-        {os ? `Download for ${getOSLabel(os)}` : "Download TCT Orbit"}
+        {os ? `Download for ${getOSLabel(os)}` : "Download Kunlong"}
       </a>
       {showSubLink && (
         <p className={`text-sm ${variant === "light" ? "text-white/75" : "text-muted-foreground"}`}>

@@ -29,7 +29,7 @@ const ROWS: Row[] = [
   },
 ];
 
-/** Interactive replica of the Orbit Shield popover. Uses site theme tokens, so it follows light/dark. */
+/** Interactive replica of the Kunlong Shield popover. Uses site theme tokens, so it follows light/dark. */
 export function ShieldPopoverMockup() {
   const [on, setOn] = React.useState(true);
   const [rows, setRows] = React.useState<Record<string, boolean>>({ ads: true, fp: true, cookies: true });
@@ -44,7 +44,7 @@ export function ShieldPopoverMockup() {
           </div>
           <div>
             <p className="flex items-center gap-1.5 text-sm font-semibold">
-              Orbit Shield
+              Kunlong Shield
               <span
                 className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] ring-1 ring-inset ${
                   on
@@ -66,7 +66,7 @@ export function ShieldPopoverMockup() {
           type="button"
           role="switch"
           aria-checked={on}
-          aria-label="Orbit Shield"
+          aria-label="Kunlong Shield"
           onClick={() => setOn(!on)}
           className={`relative inline-flex h-6 w-11 shrink-0 rounded-full border-2 border-transparent transition-colors ${
             on ? "bg-primary" : "bg-muted-foreground/30"

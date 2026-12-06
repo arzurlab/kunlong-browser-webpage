@@ -13,7 +13,7 @@ const RELEASE_BASE = "https://github.com/arzurlab/tct-orbit-browser/releases/dow
 export const STABLE_RELEASE = {
   version: "v0.1.2",
   channel: "STABLE" as const,
-  title: "TCT Orbit v0.1.2 — YouTube scrolling, faster Split View, better dark mode",
+  title: "Kunlong v0.1.2 — YouTube scrolling, faster Split View, better dark mode",
   notes: `### What's new in v0.1.2
 - **YouTube scrolling fix**: Pages on YouTube scroll smoothly again.
 - **Split View performance**: Faster, smoother Split View.
@@ -41,17 +41,17 @@ const AUTHOR = "The Capy Team";
 export const POSTS = [
   {
     slug: "introducing-tct-orbit",
-    title: "Introducing TCT Orbit: the private, focused browser",
+    title: "Introducing Kunlong: the private, focused browser",
     excerpt:
-      "TCT Orbit is a free Chromium browser with vertical tabs, Spaces, Split View and built-in ad blocking. Zero telemetry; your data stays local.",
+      "Kunlong is a free Chromium browser with vertical tabs, Spaces, Split View and built-in ad blocking. Zero telemetry; your data stays local.",
     coverImage: "/screenshots/blog-introducing.png",
     author: AUTHOR,
     tags: ["Launch", "Product", "Privacy"],
     published: true,
     publishedAt: new Date("2026-11-15T09:00:00Z"),
-    content: `Most browsers today ask you to accept telemetry, sponsored content and a tab strip that runs off the edge of the screen. We wanted something calmer: a browser that keeps your data on your machine and gets out of your way. That's **TCT Orbit**.
+    content: `Most browsers today ask you to accept telemetry, sponsored content and a tab strip that runs off the edge of the screen. We wanted something calmer: a browser that keeps your data on your machine and gets out of your way. That's **Kunlong**.
 
-## What TCT Orbit is
+## What Kunlong is
 
 - A desktop browser for **Windows, macOS and Linux**, built on **Chromium 156** (Electron 45.3.4), so modern websites just work.
 - **Free forever**: no account, no ads, no subscription. Made by The Capy Team.
@@ -69,7 +69,7 @@ See them all on the [features page](/features).
 
 ## Private by default
 
-Orbit's Privacy Shield is on from the first launch:
+Kunlong's Privacy Shield is on from the first launch:
 
 - Ad and tracker blocking with the **Ghostery ad & tracker lists**
 - Canvas, WebGL and audio **fingerprint noise**
@@ -88,25 +88,25 @@ We'd rather tell you up front:
 
 ## Try it
 
-[Download TCT Orbit v0.1.2](/download) for Windows 10/11 (x64), macOS 10.15+ (Apple Silicon) or Linux (x64), and see how browsing feels when your software respects your attention.`,
+[Download Kunlong v0.1.2](/download) for Windows 10/11 (x64), macOS 10.15+ (Apple Silicon) or Linux (x64), and see how browsing feels when your software respects your attention.`,
   },
   {
     slug: "why-we-store-everything-locally",
-    title: "Why TCT Orbit stores everything locally",
+    title: "Why Kunlong stores everything locally",
     excerpt:
-      "Where TCT Orbit keeps your history, bookmarks and notes, what its Privacy Shield blocks, and the only three network connections the browser makes on its own.",
+      "Where Kunlong keeps your history, bookmarks and notes, what its Privacy Shield blocks, and the only three network connections the browser makes on its own.",
     coverImage: "/screenshots/blog-privacy.png",
     author: AUTHOR,
     tags: ["Privacy", "Security", "Engineering"],
     published: true,
     publishedAt: new Date("2026-11-18T11:00:00Z"),
-    content: `Timing patterns, screen sizes and DNS lookups can re-identify people even in "anonymized" data. So instead of promising to handle your data carefully, Orbit doesn't collect it at all.
+    content: `Timing patterns, screen sizes and DNS lookups can re-identify people even in "anonymized" data. So instead of promising to handle your data carefully, Kunlong doesn't collect it at all.
 
 ## Where your data lives
 
-Everything Orbit knows about you stays in local files on your own device.
+Everything Kunlong knows about you stays in local files on your own device.
 
-| Data | Typical browser | TCT Orbit |
+| Data | Typical browser | Kunlong |
 | :--- | :--- | :--- |
 | History | Vendor sync servers | Local JSON files |
 | Spaces and bookmarks | Cloud profile | Local JSON files |
@@ -114,7 +114,7 @@ Everything Orbit knows about you stays in local files on your own device.
 | Cookies | Local | Local, encrypted on disk |
 | Sync | Vendor servers | Optional encrypted file in your own OneDrive, Dropbox or iCloud |
 
-There's no Orbit account and no Orbit server, so there's nothing for us to leak, sell or hand over.
+There's no Kunlong account and no Kunlong server, so there's nothing for us to leak, sell or hand over.
 
 ## What the Privacy Shield blocks
 
@@ -130,11 +130,11 @@ It also sends **Global Privacy Control**, uses a strict referrer policy, support
 ## Hardening the app itself
 
 - Web pages run in sandboxed, isolated windows.
-- Orbit only runs its own bundled code, with tamper checks.
+- Kunlong only runs its own bundled code, with tamper checks.
 - Debug launch options are disabled.
 - The User-Agent has no Electron signature, so you look like any other Chromium user.
 
-## The only connections Orbit makes on its own
+## The only connections Kunlong makes on its own
 
 Apart from the sites you visit, the browser connects to just three things:
 
@@ -142,15 +142,15 @@ Apart from the sites you visit, the browser connects to just three things:
 2. **Your DNS-over-HTTPS provider**, the one you picked.
 3. **A Tor check**, only when Tor mode is on.
 
-None of them carry analytics or usage data. Orbit is open source under GPL-3.0, so you can check all of this in the source.
+None of them carry analytics or usage data. Kunlong is open source under GPL-3.0, so you can check all of this in the source.
 
-See the full breakdown on the [privacy page](/privacy-features), or [download Orbit](/download) and try it yourself.`,
+See the full breakdown on the [privacy page](/privacy-features), or [download Kunlong](/download) and try it yourself.`,
   },
   {
     slug: "mastering-spaces-and-split-view",
-    title: "How to use Spaces and Split View in TCT Orbit",
+    title: "How to use Spaces and Split View in Kunlong",
     excerpt:
-      "A practical guide to Spaces, Split View, Space notes and the Command Bar in TCT Orbit, with the keyboard shortcuts that make each one fast.",
+      "A practical guide to Spaces, Split View, Space notes and the Command Bar in Kunlong, with the keyboard shortcuts that make each one fast.",
     coverImage: "/screenshots/blog-spaces.png",
     author: AUTHOR,
     tags: ["Productivity", "Guide"],
@@ -198,37 +198,37 @@ Press \`Ctrl/Cmd+Shift+N\` to open notes for the current Space. Notes are saved 
 | Search all tabs | \`Ctrl/Cmd+Shift+A\` |
 | Zen / Reader | \`F11\` / \`F9\` |
 
-Press \`Ctrl/Cmd+/\` (or \`?\`) in Orbit for the full list, or see every shortcut on the [features page](/features#keyboard).`,
+Press \`Ctrl/Cmd+/\` (or \`?\`) in Kunlong for the full list, or see every shortcut on the [features page](/features#keyboard).`,
   },
 ];
 
 export const FAQS = [
   {
     category: "General",
-    question: "What makes TCT Orbit different from Chrome, Edge and Brave?",
+    question: "What makes Kunlong different from Chrome, Edge and Brave?",
     answer:
-      "Orbit is built for focus and privacy. It sends zero telemetry, has no sponsored feeds, crypto or rewards programs, and keeps your data in local files on your device. It adds a vertical sidebar with Spaces, Split View, Zen and Reader modes, Space notes and a Pomodoro timer.",
+      "Kunlong is built for focus and privacy. It sends zero telemetry, has no sponsored feeds, crypto or rewards programs, and keeps your data in local files on your device. It adds a vertical sidebar with Spaces, Split View, Zen and Reader modes, Space notes and a Pomodoro timer.",
     order: 1,
   },
   {
     category: "General",
-    question: "Is TCT Orbit built on Chromium?",
+    question: "Is Kunlong built on Chromium?",
     answer:
-      "Yes. Orbit v0.1.2 is built on Electron 45.3.4 with Chromium 156, so modern websites work as expected. Chrome extensions are not supported yet.",
+      "Yes. Kunlong v0.1.2 is built on Electron 45.3.4 with Chromium 156, so modern websites work as expected. Chrome extensions are not supported yet.",
     order: 2,
   },
   {
     category: "General",
-    question: "Is TCT Orbit free?",
+    question: "Is Kunlong free?",
     answer:
-      "Yes. TCT Orbit is completely free, with no account, ads or subscription. It is developed by The Capy Team (TCT).",
+      "Yes. Kunlong is completely free, with no account, ads or subscription. It is developed by The Capy Team (TCT).",
     order: 3,
   },
   {
     category: "Privacy",
-    question: "Does TCT Orbit collect any telemetry or browsing history?",
+    question: "Does Kunlong collect any telemetry or browsing history?",
     answer:
-      "No. Orbit has no analytics, crash-report or telemetry endpoints. History, bookmarks, Spaces, notes and settings are stored as local JSON files on your device, and cookies are encrypted on disk. The only connections the browser makes on its own are ad-blocker list downloads, your chosen DNS-over-HTTPS provider, and a Tor check when Tor mode is on.",
+      "No. Kunlong has no analytics, crash-report or telemetry endpoints. History, bookmarks, Spaces, notes and settings are stored as local JSON files on your device, and cookies are encrypted on disk. The only connections the browser makes on its own are ad-blocker list downloads, your chosen DNS-over-HTTPS provider, and a Tor check when Tor mode is on.",
     order: 4,
   },
   {
@@ -242,12 +242,12 @@ export const FAQS = [
     category: "Features",
     question: "Can I import my bookmarks and history from other browsers?",
     answer:
-      "Yes. Orbit imports bookmarks and history from Chrome, Edge, Brave, Vivaldi, Opera and Firefox, and bookmarks from an HTML bookmarks file. Passwords are not imported.",
+      "Yes. Kunlong imports bookmarks and history from Chrome, Edge, Brave, Vivaldi, Opera and Firefox, and bookmarks from an HTML bookmarks file. Passwords are not imported.",
     order: 6,
   },
   {
     category: "Features",
-    question: "Can I run Chrome extensions in TCT Orbit?",
+    question: "Can I run Chrome extensions in Kunlong?",
     answer: "Not yet. Extensions are not supported in the current version.",
     order: 7,
   },
@@ -255,14 +255,14 @@ export const FAQS = [
     category: "Features",
     question: "How do Spaces differ from tab groups?",
     answer:
-      "Tab groups add colored labels to one crowded tab strip. In Orbit, each Space is its own workspace in the vertical sidebar, with its own tabs and notes, so work and personal browsing stay apart.",
+      "Tab groups add colored labels to one crowded tab strip. In Kunlong, each Space is its own workspace in the vertical sidebar, with its own tabs and notes, so work and personal browsing stay apart.",
     order: 8,
   },
   {
     category: "Sync & Data",
     question: "How does sync work without a cloud server?",
     answer:
-      "Orbit can save an encrypted backup file to a folder you already sync, such as OneDrive, Dropbox or iCloud. Your other devices read that file. There is no Orbit server, and we never see your data.",
+      "Kunlong can save an encrypted backup file to a folder you already sync, such as OneDrive, Dropbox or iCloud. Your other devices read that file. There is no Kunlong server, and we never see your data.",
     order: 9,
   },
   {
@@ -274,7 +274,7 @@ export const FAQS = [
   },
   {
     category: "General",
-    question: "Does Orbit update itself?",
+    question: "Does Kunlong update itself?",
     answer:
       "Not yet. Auto-update isn't available, so download new versions from the Download page. The changelog lists every release.",
     order: 11,

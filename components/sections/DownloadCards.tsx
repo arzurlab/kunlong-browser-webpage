@@ -83,10 +83,10 @@ export function DownloadCards({ release }: DownloadCardsProps) {
     const url = release?.assets.find((a) => a.fileType === type)?.fileUrl;
     return url ? decodeURIComponent(url.split("/").pop() || fallback) : fallback;
   };
-  const exeName = fileName("exe", "tct-orbit-setup.exe");
-  const dmgName = fileName("dmg", "tct-orbit.dmg");
-  const appImageName = fileName("AppImage", "tct-orbit.AppImage");
-  const debName = fileName("deb", "tct-orbit.deb");
+  const exeName = fileName("exe", "kunlong-setup.exe");
+  const dmgName = fileName("dmg", "kunlong.dmg");
+  const appImageName = fileName("AppImage", "kunlong.AppImage");
+  const debName = fileName("deb", "kunlong.deb");
 
   return (
     <div className="space-y-10">
@@ -343,7 +343,7 @@ export function DownloadCards({ release }: DownloadCardsProps) {
               </div>
               <div className="flex items-start gap-2.5">
                 <span className="size-5 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center shrink-0">2</span>
-                <span>Open the DMG and drag <strong>TCT Orbit.app</strong> into Applications. The app isn&apos;t notarized yet, so if macOS blocks it, go to <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> (macOS 14 or older: right-click it and choose <strong>Open</strong>).</span>
+                <span>Open the DMG and drag <strong>Kunlong.app</strong> into Applications. The app isn&apos;t notarized yet, so if macOS blocks it, go to <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> (macOS 14 or older: right-click it and choose <strong>Open</strong>).</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <span className="size-5 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center shrink-0">3</span>

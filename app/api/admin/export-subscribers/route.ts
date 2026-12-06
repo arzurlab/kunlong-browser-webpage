@@ -14,7 +14,7 @@ export async function GET() {
     status: 200,
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="tct-orbit-subscribers-${new Date().toISOString().slice(0, 10)}.csv"`,
+      "Content-Disposition": `attachment; filename="kunlong-subscribers-${new Date().toISOString().slice(0, 10)}.csv"`,
     },
   });
 }

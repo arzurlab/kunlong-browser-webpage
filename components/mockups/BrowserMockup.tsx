@@ -134,7 +134,7 @@ function SearchPage() {
     <div className="flex h-full flex-col items-center justify-center bg-(--ob-page) px-[7%] text-(--ob-fg)">
       <div className="flex items-center gap-2">
         <Image src="/logo.png" alt="" width={22} height={22} className="object-contain" />
-        <span className="font-heading text-lg sm:text-xl font-bold tracking-tight">TCT Orbit</span>
+        <span className="font-heading text-lg sm:text-xl font-bold tracking-tight">Kunlong</span>
       </div>
 
       <div className="mt-5 flex h-9 w-full max-w-lg items-center gap-2 rounded-full border border-(--ob-border) bg-(--ob-card) pl-3.5 pr-1.5 text-[11px] text-(--ob-muted) shadow-sm">
@@ -423,7 +423,7 @@ export function BrowserMockup() {
               <PanelLeft className="size-3.5" />
             </button>
             <Image src="/logo.png" alt="" width={14} height={14} className="object-contain" />
-            <span className="hidden sm:inline font-semibold text-(--ob-fg)">TCT Orbit</span>
+            <span className="hidden sm:inline font-semibold text-(--ob-fg)">Kunlong</span>
             <button
               onClick={() => switchSpace(spaceId === "personal" ? "work" : "personal")}
               className="hidden md:flex items-center gap-1.5 rounded-full bg-(--ob-active) px-2 py-0.5 text-[10.5px] font-medium text-(--ob-fg) hover:bg-(--ob-hover)"

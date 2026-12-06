@@ -30,7 +30,7 @@ const FEEDBACK_TYPES = [
     icon: Bug,
     placeholder: "What happened, and what did you expect? Include your OS and the steps to reproduce it.",
   },
-  { value: "feature", label: "Idea", icon: Lightbulb, placeholder: "What would you like Orbit to do, and why?" },
+  { value: "feature", label: "Idea", icon: Lightbulb, placeholder: "What would you like Kunlong to do, and why?" },
   { value: "other", label: "Other", icon: MessageSquare, placeholder: "Tell us what's on your mind." },
 ] as const;
 
@@ -202,7 +202,7 @@ export function SupportClient({ initialFaqs }: SupportClientProps) {
                 <div>
                   <p className="text-white/60">Reporting a bug?</p>
                   <p className="font-medium">
-                    Orbit sends no crash reports, so include your OS and the steps to reproduce it.
+                    Kunlong sends no crash reports, so include your OS and the steps to reproduce it.
                   </p>
                 </div>
               </li>
@@ -218,7 +218,7 @@ export function SupportClient({ initialFaqs }: SupportClientProps) {
                 </span>
                 <h3 className="mt-5 text-xl font-semibold">Message sent</h3>
                 <p className="mt-2 max-w-xs text-muted-foreground">
-                  Thanks for helping make Orbit better. If you left your email, we&apos;ll reply there.
+                  Thanks for helping make Kunlong better. If you left your email, we&apos;ll reply there.
                 </p>
                 <Button variant="outline" onClick={() => setFeedbackSuccess(false)} className="mt-6 rounded-full px-5">
                   Send another message

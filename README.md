@@ -1,14 +1,14 @@
-# TCT Orbit — Marketing Website & Web Platform
+# Kunlong — Marketing Website & Web Platform
 
-A modern, production-quality marketing website for **TCT Orbit**, a fast, private, distraction-free desktop web browser for Windows, macOS, and Linux.
+A modern, production-quality marketing website for **Kunlong**, a fast, private, distraction-free desktop web browser for Windows, macOS, and Linux.
 
-- **Product Name**: TCT Orbit
+- **Product Name**: Kunlong
 - **Developed By**: The Capy Team (TCT)
 - **Browser Repository**: [https://github.com/arzurlab/tct-orbit-browser](https://github.com/arzurlab/tct-orbit-browser)
 - **Domain**: [tctorbitbrowser.vercel.app](https://tctorbitbrowser.vercel.app)
 - **Support Email**: [bunchhenghangcs@gmail.com](mailto:bunchhenghangcs@gmail.com)
 - **Current Version**: v0.1.2
-- **Taglines**: *"Browse in orbit. Focused, fast, private."* / *"The browser that stays out of your way."*
+- **Taglines**: *"Focused, fast, private."* / *"The browser that stays out of your way."*
 
 ---
 

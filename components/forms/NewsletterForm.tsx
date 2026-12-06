@@ -38,7 +38,7 @@ export function NewsletterForm() {
     return (
       <div className="flex items-center gap-2 text-sm text-emerald-500 font-medium p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20">
         <CheckCircle2 className="size-4 shrink-0" />
-        <span>You are subscribed to Orbit updates!</span>
+        <span>You are subscribed to Kunlong updates!</span>
       </div>
     );
   }

@@ -1,8 +1,8 @@
 import NotFound from "../not-found";
 
 export const metadata = {
-  title: "404 Not Found — Lost in Orbit",
-  description: "The requested coordinate does not exist in this sector.",
+  title: "404 Not Found — Kunlong",
+  description: "The requested page could not be found.",
 };
 
 export default function Custom404Page() {

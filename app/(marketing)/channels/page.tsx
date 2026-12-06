@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "Release Channels — Stable, Nova, Deep & Canary",
   description:
-    "TCT Orbit release channels: Stable is available now. Nova (beta), Deep (nightly) and Canary (experimental) are coming soon.",
+    "Kunlong release channels: Stable is available now. Nova (beta), Deep (nightly) and Canary (experimental) are coming soon.",
 };
 
 export default async function ChannelsPage() {
@@ -25,7 +25,7 @@ export default async function ChannelsPage() {
   const channels = [
     {
       id: "STABLE",
-      name: "TCT Orbit Stable",
+      name: "Kunlong Stable",
       subtitle: "For everyday browsing",
       version: channelData.STABLE?.version || "Latest",
       description: "The recommended build for daily use.",
@@ -40,7 +40,7 @@ export default async function ChannelsPage() {
     },
     {
       id: "NOVA",
-      name: "TCT Orbit Nova",
+      name: "Kunlong Nova",
       subtitle: "Public beta",
       version: channelData.NOVA?.version,
       description: "Try new features before they reach Stable.",
@@ -54,7 +54,7 @@ export default async function ChannelsPage() {
     },
     {
       id: "DEEP",
-      name: "TCT Orbit Deep",
+      name: "Kunlong Deep",
       subtitle: "Nightly builds",
       version: channelData.DEEP?.version,
       description: "Built from the main development branch. Expect rough edges.",
@@ -68,7 +68,7 @@ export default async function ChannelsPage() {
     },
     {
       id: "CANARY",
-      name: "TCT Orbit Canary",
+      name: "Kunlong Canary",
       subtitle: "Experimental builds",
       version: channelData.CANARY?.version,
       description: "For testing experiments. May break or crash.",
@@ -88,7 +88,7 @@ export default async function ChannelsPage() {
       <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-4">
         <p className="text-sm font-medium text-primary">Release velocity</p>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-foreground">
-          Choose your Orbit. <br />
+          Choose your Kunlong. <br />
           <span className="text-muted-foreground">
             Stable now. More channels soon.
           </span>

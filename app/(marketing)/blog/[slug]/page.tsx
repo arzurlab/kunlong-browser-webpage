@@ -51,14 +51,14 @@ export async function generateMetadata(props: PostPageProps): Promise<Metadata> 
   return {
     title: post.title,
     description: post.excerpt,
-    keywords: [...post.tags, "TCT Orbit", "private browser"],
+    keywords: [...post.tags, "Kunlong", "private browser"],
     authors: [{ name: post.author }],
     alternates: { canonical: url },
     openGraph: {
       title: post.title,
       description: post.excerpt,
       type: "article",
-      siteName: "TCT Orbit",
+      siteName: "Kunlong",
       publishedTime: post.publishedAt,
       authors: [post.author],
       tags: post.tags,
@@ -197,7 +197,7 @@ async function BlogPostContent(props: PostPageProps) {
         {/* Share / Footer */}
         <div className="mt-16 pt-8 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
           <div className="flex items-center gap-2">
-            <span>Published in the <strong>TCT Orbit Journal</strong></span>
+            <span>Published in the <strong>Kunlong Journal</strong></span>
           </div>
 
           <div className="flex items-center gap-3">
@@ -205,7 +205,7 @@ async function BlogPostContent(props: PostPageProps) {
               <Link href="/features">Explore features</Link>
             </Button>
             <Button asChild size="sm" className="rounded-full px-4">
-              <Link href="/download">Download TCT Orbit</Link>
+              <Link href="/download">Download Kunlong</Link>
             </Button>
           </div>
         </div>

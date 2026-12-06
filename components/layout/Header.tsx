@@ -99,7 +99,7 @@ export function Header() {
               </nav>
               <Button asChild className="mt-auto w-full rounded-full">
                 <Link href="/download" onClick={() => setMobileOpen(false)}>
-                  Download TCT Orbit
+                  Download Kunlong
                 </Link>
               </Button>
             </SheetContent>

@@ -9,7 +9,7 @@ import { Clock, User } from "lucide-react";
 export const metadata: Metadata = {
   title: "Blog — Privacy, Product & Productivity Guides",
   description:
-    "News, privacy deep dives and how-to guides for TCT Orbit, the free, private browser from The Capy Team.",
+    "News, privacy deep dives and how-to guides for Kunlong, the free, private browser from The Capy Team.",
   alternates: { canonical: "/blog" },
 };
 
@@ -22,12 +22,12 @@ export default function BlogPage(props: BlogPageProps) {
     <div className="relative pt-12 pb-24 space-y-12">
       {/* Static App Shell Header (Instant) */}
       <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <p className="text-sm font-medium text-primary">The orbit journal</p>
+        <p className="text-sm font-medium text-primary">The Kunlong journal</p>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-foreground">
           Engineering &amp; Privacy Insights
         </h1>
         <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-          How Orbit keeps your data on your device, what&apos;s new, and guides to browsing with less clutter.
+          How Kunlong keeps your data on your device, what&apos;s new, and guides to browsing with less clutter.
         </p>
       </div>
 

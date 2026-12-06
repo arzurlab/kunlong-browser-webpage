@@ -34,8 +34,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "TCT Orbit — Browse in Orbit. Focused, Fast, Private.",
-    template: "%s | TCT Orbit",
+    default: "Kunlong — Focused, Fast, Private.",
+    template: "%s | Kunlong",
   },
   description:
     "A fast, distraction-free desktop web browser for Windows, macOS and Linux. Built on Chromium with sovereign local data, spaces, split view and zero telemetry.",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     "spaces",
     "split view",
     "zero telemetry",
-    "TCT Orbit",
+    "Kunlong",
   ],
   authors: [{ name: "The Capy Team (TCT)" }],
   creator: "The Capy Team (TCT)",
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "TCT Orbit",
-    title: "TCT Orbit — Browse in Orbit. Focused, Fast, Private.",
+    siteName: "Kunlong",
+    title: "Kunlong — Focused, Fast, Private.",
     description:
       "A fast, distraction-free desktop web browser for Windows, macOS and Linux. Built on Chromium with sovereign local data and zero telemetry.",
     images: [
@@ -65,13 +65,13 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "TCT Orbit Browser",
+        alt: "Kunlong Browser",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TCT Orbit — Browse in Orbit. Focused, Fast, Private.",
+    title: "Kunlong — Focused, Fast, Private.",
     description:
       "A fast, distraction-free desktop web browser for Windows, macOS and Linux. Zero telemetry, spaces, split view.",
     images: ["/opengraph-image"],
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "TCT Orbit",
+  name: "Kunlong",
   image: `${siteUrl}/logo.png`,
   operatingSystem: "Windows 10/11 (x64), macOS 10.15+ (Apple Silicon), Linux (x64)",
   applicationCategory: "BrowserApplication",

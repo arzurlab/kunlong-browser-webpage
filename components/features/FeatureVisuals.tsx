@@ -5,7 +5,7 @@
  */
 import { Search, CloudRain, Waves, Coffee, Sparkles, Activity } from "lucide-react";
 
-function Frame({ children, url = "tctorbit.com", className = "" }: { children: React.ReactNode; url?: string; className?: string }) {
+function Frame({ children, url = "kunlong.app", className = "" }: { children: React.ReactNode; url?: string; className?: string }) {
   return (
     <div
       aria-hidden

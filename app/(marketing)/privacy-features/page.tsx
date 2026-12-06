@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Privacy Architecture — Zero-Cloud Telemetry Guarantee",
   description:
-    "How TCT Orbit keeps your data on your device: local JSON storage, zero telemetry, fingerprint noise, per-site permissions, app hardening, and a complete list of the browser's own network connections.",
+    "How Kunlong keeps your data on your device: local JSON storage, zero telemetry, fingerprint noise, per-site permissions, app hardening, and a complete list of the browser's own network connections.",
 };
 
 export default function PrivacyFeaturesPage() {
@@ -31,7 +31,7 @@ export default function PrivacyFeaturesPage() {
           </span>
         </h1>
         <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-          Privacy isn&apos;t a setting in TCT Orbit, it&apos;s how it&apos;s built. Orbit sends zero telemetry and keeps your history, bookmarks and settings in local files on your device.
+          Privacy isn&apos;t a setting in Kunlong, it&apos;s how it&apos;s built. Kunlong sends zero telemetry and keeps your history, bookmarks and settings in local files on your device.
         </p>
       </div>
 
@@ -40,7 +40,7 @@ export default function PrivacyFeaturesPage() {
         <div className="rounded-3xl border border-border/60 bg-card/60 backdrop-blur-xl p-6 sm:p-10 shadow-2xl space-y-6">
           <div className="text-center space-y-1">
             <h3 className="text-xl font-semibold text-foreground">
-              Data Locality Architecture: TCT Orbit vs. Traditional Browsers
+              Data Locality Architecture: Kunlong vs. Traditional Browsers
             </h3>
             <p className="text-xs text-muted-foreground">
               Technical topological diagram showing outbound network boundaries
@@ -209,7 +209,7 @@ export default function PrivacyFeaturesPage() {
       <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="text-center space-y-2">
           <h2 className="text-3xl font-semibold text-foreground">
-            The Five Pillars of Orbit Privacy
+            The Five Pillars of Kunlong Privacy
           </h2>
           <p className="text-sm text-muted-foreground">
             Concrete technical implementations, not vague marketing promises.
@@ -225,7 +225,7 @@ export default function PrivacyFeaturesPage() {
               1. Local JSON Storage
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Your history, bookmarks, Spaces, notes and settings are saved as local JSON files on your device. Orbit has no cloud database that could be subpoenaed, leaked or breached. For extra protection, turn on full-disk encryption (BitLocker, FileVault or LUKS).
+              Your history, bookmarks, Spaces, notes and settings are saved as local JSON files on your device. Kunlong has no cloud database that could be subpoenaed, leaked or breached. For extra protection, turn on full-disk encryption (BitLocker, FileVault or LUKS).
             </p>
           </div>
 
@@ -237,7 +237,7 @@ export default function PrivacyFeaturesPage() {
               2. Zero Telemetry
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              When you launch TCT Orbit, your network card does not communicate with any corporate analytics endpoint. We do not track which features you use, how many tabs you keep open, or what you type into the omnibox.
+              When you launch Kunlong, your network card does not communicate with any corporate analytics endpoint. We do not track which features you use, how many tabs you keep open, or what you type into the omnibox.
             </p>
           </div>
 
@@ -249,7 +249,7 @@ export default function PrivacyFeaturesPage() {
               3. Fingerprint Noise
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Ad networks read canvas pixels, WebGL details and audio output to identify your device. Orbit adds small amounts of noise to these readings so sites can&apos;t build a stable fingerprint of your hardware.
+              Ad networks read canvas pixels, WebGL details and audio output to identify your device. Kunlong adds small amounts of noise to these readings so sites can&apos;t build a stable fingerprint of your hardware.
             </p>
           </div>
 
@@ -261,7 +261,7 @@ export default function PrivacyFeaturesPage() {
               4. Clean User-Agent
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Orbit is built on Electron, but it strips the Electron signature from its User-Agent. Sites see a standard Chromium browser, so you blend in with everyone else.
+              Kunlong is built on Electron, but it strips the Electron signature from its User-Agent. Sites see a standard Chromium browser, so you blend in with everyone else.
             </p>
           </div>
 
@@ -300,7 +300,7 @@ export default function PrivacyFeaturesPage() {
             <div className="size-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
               <Globe className="size-5" />
             </div>
-            <h3 className="text-lg font-heading font-semibold text-foreground">Every connection Orbit makes on its own</h3>
+            <h3 className="text-lg font-heading font-semibold text-foreground">Every connection Kunlong makes on its own</h3>
           </div>
           <p className="text-sm text-muted-foreground leading-relaxed">
             Apart from the sites you visit, these are the only network connections the browser makes by itself. None of them carry analytics or usage data.
@@ -323,7 +323,7 @@ export default function PrivacyFeaturesPage() {
           <Button asChild size="lg" className="rounded-full bg-primary text-primary-foreground px-8 font-semibold shadow-lg">
             <Link href="/download" className="flex items-center gap-2">
               <Download className="size-5" />
-              <span>Download TCT Orbit</span>
+              <span>Download Kunlong</span>
             </Link>
           </Button>
           <p className="text-xs text-muted-foreground">
